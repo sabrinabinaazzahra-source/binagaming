@@ -1,0 +1,25 @@
+#include<iostream>
+using namespace std;
+
+int main(){
+typedef struct
+ {long int hh ;
+  long int mm;
+  long int ss;
+
+} jam;
+
+jam J ;
+long int totaldetik;
+
+cout <<"Jam  :";
+cin >> J.hh;
+cout <<"Menit :";
+cin >> J.mm;
+cout <<"Detik :";
+cin >> J.ss;
+
+totaldetik = (J.hh*3600)+(J.mm*60) + J.ss;
+cout << " total detik :" << totaldetik;
+
+}
